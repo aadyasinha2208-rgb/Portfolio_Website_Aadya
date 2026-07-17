@@ -24,6 +24,9 @@
 
     <!-- Favicon -->
      <link rel="icon" href="images/favicon.png" type="image/png">
+     <link rel="stylesheet" href="styles.css">
+     
+
 </head>
 <body>
     <!--  NAVIGATION  -->
@@ -45,20 +48,59 @@
     <!--About Section -->
     <section id="about">
         <h2>About Me</h2>
-        <img src="images/profile.jpg" alt=" Aadya's Profile Picture" width="200" height="200">
-        <p>I am a web developer with a passion for creating beautiful and functional websites.</p>
+       <figure>
+    <img src="images/profile.jpg" alt="Portrait of Aadya Sinha for the portfolio profile picture"
+         width="200"
+         height="200">
+
+    <figcaption>
+        Aadya Sinha - Web Developer and Computer Science Student
+    </figcaption>
+</figure>
     </section>
 
     <!--Skills Section -->
-    <section id="skills">
-        <h2>Skills</h2>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>React</li>
-        </ul>
-    </section>
+   <section id="skills">
+    <h2>Skills</h2>
+
+    <table border="1" cellpadding="10" cellspacing="1">
+        <tr>
+            <th>Technology</th>
+            <th>Proficiency</th>
+            <th>Years of Experience</th>
+        </tr>
+
+        <tr>
+            <td>HTML</td>
+            <td>Intermediate</td>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <td>CSS</td>
+            <td>Beginner</td>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <td>JavaScript</td>
+            <td>Beginner</td>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <td>React</td>
+            <td>Beginner</td>
+            <td>0</td>
+        </tr>
+
+        <tr>
+            <td>Python</td>
+            <td>Intermediate</td>
+            <td>1</td>
+        </tr>
+    </table>
+</section>
 
     <!--Projects Section -->
     <section id="projects">
@@ -68,8 +110,13 @@
             <p>A simple web application made with html, css and javascript.</p>
             <a href="project1.html" class="btn">View Project</a>
             <!--Embed youtube video (iframe)-->
-            <iframe width="300" height="169" src="https://www.youtube.com/embed/tqjJrXd27m4" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+          <iframe width="300"height="170"src="https://www.youtube.com/embed/tqjJrXd27m4"title="Portfolio Project Demo"
+          allowfullscreen>
 
+    Your browser does not support embedded videos.
+    You can watch the video on YouTube.
+
+</iframe>
             <h3>Project 2</h3>
             <p>A simple Portfolio website made with html, css and javascript.</p>
             <a href="#" class="btn">View Project</a>
@@ -80,14 +127,18 @@
             <p>A simple registration form made with html, css and javascript.</p>
             <a href="#" class="btn">View Project</a>
         </div>
-    </section>
-    <h4>MY LEARNING JOURNEY
-        <ol>
-            <li>Started learning HTML and web dev basics</li>
-            <li>Practiced creating webpages using HTML</li>
-            <li>Learned about forms, tables, semantic tags etc.</li>
-            <li>Started exploring new projects in HTML/CSS</li>
-    </h4>
+    <section id="learning">
+
+<h2>My Learning Journey</h2>
+
+<ol>
+    <li>Started learning HTML and web dev basics</li>
+    <li>Practiced creating webpages using HTML</li>
+    <li>Learned about forms, tables, semantic tags, etc.</li>
+    <li>Started exploring new projects in HTML/CSS</li>
+</ol>
+
+</section>
     
 
     <!--Contact Section -->
@@ -95,20 +146,32 @@
         <h2>Contact Me</h2>
         <p>Have a project in mind? lets connect!🚀</p>
         <form action ="/submit" method="POST">
-            <label for="name"> Your Name:</label>
+            <label for="name"> Your Name: <br></label>
             <input type="text" id="name" name="name" placeholder=" Enter your name" required>
-            <label for="email">Email:</label>
+            <br><br>
+
+            <label for="email">Email: <br></label>
             <input type="email" id="email" name="email" placeholder=" Enter your email" required>
-            <label for="message">Message:</label>
-            <label for ="subject">Subject:</label>
-            <select id="subject" name="subject" required>
-                <option value="">-- Select a topic --</option>
-                <option value="web development">We want to hire you</option>
-                <option value="ui-ux design">I want to collaborate on a UI/UX design project</option>
-                <option value="other">other</option>
-            </select>
-            <label for="message">Message:</label>
+            <br><br>
+
+            <label for="message">Message:<br></label>
             <textarea id="message" name="message" rows="5" placeholder=" tell me about your project..."></textarea>
+            <br><br>
+
+
+            <label for ="subject">Subject:<br></label>
+            <select id="subject" name="subject" required>
+                <br><br>
+
+                <option value="">-- Select a topic -- <br></option>
+
+                <option value="web development">We want to hire you<br></option>
+                <option value="ui-ux design">I want to collaborate on a UI/UX design project<br></option>
+                <option value="other">other<br></option>
+            </select>
+            <label for="message">Message:<br></label>
+            <textarea id="message" name="message" rows="5" placeholder=" tell me about your project..."></textarea>
+
             <button type="submit">Send Message🚀</button>
         </form>
             
@@ -120,6 +183,8 @@
         <p>GitHub: <a href="https://github.com/aadyasinha2208-rgb" target="_blank">github.com/aadyasinha2208-rgb</a></p>
         <p>Phone: <a href="tel:+91 9508132138">+91 9508132138</a></p>
     </section>
+    
+
 
     <!-- Footer Section -->
      <footer>
