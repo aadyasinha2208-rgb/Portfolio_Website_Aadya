@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form action="/submit" method="POST">
+
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password">
+
+        <br><br>
+
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" name="age">
+
+        <br><br>
+
+        <p>Experience Level:</p>
+
+        <input type="radio" id="beginner" name="level">
+        <label for="beginner">Beginner</label>
+
+        <input type="radio" id="intermediate" name="level">
+        <label for="intermediate">Intermediate</label>
+
+        <br><br>
+
+        <p>Technologies:</p>
+
+        <input type="checkbox" id="html" name="tech">
+        <label for="html">HTML</label>
+
+        <input type="checkbox" id="css" name="tech">
+        <label for="css">CSS</label>
+
+        <br><br>
+
+        <label for="country">Country:</label><br>
+
+        <select id="country" name="country">
+            <option>Choose Country</option>
+            <option>India</option>
+            <option>United States</option>
+            <option>United Kingdom</option>
+        </select>
+
+        <br><br>
+
+        <label for="message">Message:</label><br>
+
+        <textarea id="message" name="message" rows="5" cols="30" placeholder="Type here..."></textarea>
+
+        <br><br>
+
+        <label for="resume">Upload Resume:</label><br>
+        <input type="file" id="resume" name="resume">
+
+        <br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob">
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
