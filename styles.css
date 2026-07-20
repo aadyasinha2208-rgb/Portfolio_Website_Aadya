@@ -66,4 +66,69 @@ body {
     margin-bottom: 20px;
  
 }
+/* Skills Section */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+}
+
+/* Individual Skill Box */
+.skill {
+    background: var(--light);
+    border: 2px solid var(--primary);
+    border-radius: 12px;
+    padding: 30px 20px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover Effect */
+.skill:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    background: var(--primary);
+    color: var(--white);
+   
+}
+/* PROJECTS SECTION */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.project-card {
+    background: var(--light);
+    border: 2px solid var(--primary);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    color: var(--white);
+    background: var(--primary);
+}
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.project-card body {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column; 
+}
+
+
+   
  
