@@ -1,135 +1,361 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Basic Meta Tags -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
     <title>Aadya Sinha | Web Developer</title>
-    <meta name="description" content="Portfolio of Aadya Sinha, web developer">
+    <meta name="description" content="Portfolio of Aadya Sinha, a passionate web developer creating responsive and user-friendly websites.">
+    <meta name="keywords" content="Aadya Sinha, Portfolio, Web Developer, HTML, CSS, JavaScript">
+    <meta name="author" content="Aadya Sinha">
+
+    <!-- Open Graph Tags -->
     <meta property="og:title" content="Aadya Sinha | Web Developer">
+    <meta property="og:description" content="Explore the portfolio of Aadya Sinha, showcasing web development projects and skills.">
     <meta property="og:image" content="preview.jpg">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Aadya Sinha | Web Developer">
+    <meta name="twitter:description" content="Portfolio of Aadya Sinha">
+
+    <!-- Favicon -->
     <link rel="icon" href="favicon.ico">
     <link rel="stylesheet" href="styles.css">  <!-- Ready for Day 5! -->
+
+
 </head>
+
 <body>
- 
-    <!-- HEADER + NAVIGATION -->
+
+    <!-- ================= HEADER ================= -->
+
     <header class="site-header">
+
         <nav class="navbar">
-            <div class="logo">AS</div>
+
+            <div 
+            class="logo"><strong>AS</strong>
+        </div>
+
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-                            <!-- FOR DARK MODE -->
-            <button class="theme-toggle" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">
+
+            <!-- Dark Mode Button -->
+            <button
+                class="theme-toggle"
+                aria-label="Toggle Dark Mode"
+                title="Toggle Dark Mode">
                 🌙
             </button>
+
             <!-- Mobile Menu -->
-                <button
-                    class="menu-toggle"
-                    aria-label="Toggle Navigation"
-                    aria-expanded="false">
-                    ☰
-                </button>
+            <button
+                class="menu-toggle"
+                aria-label="Toggle Navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
         </nav>
+
     </header>
- 
-    <!-- MAIN CONTENT -->
+
+    <!-- ================= MAIN ================= -->
+
     <main>
- 
-        <!-- HERO SECTION -->
+
+        <!-- Hero -->
+
         <section class="hero-section">
-            <h1>Hi, I'm <span class="highlight">Aadya Sinha</span> 👋</h1>
-             <p>I build beautiful, fast, accessible websites.</p>
-           
+
+            <h1>
+               <strong>Hi, I'm </strong> 
+                <span class="highlight">Aadya Sinha</span>
+                👋
+            </h1>
+
+            <p>
+               <strong>I build </strong><strong>beautiful</strong>,
+                <strong>fast</strong>, and
+                <strong>accessible websites</strong>.
+            </p>
+
             <div class="hero-buttons">
-                <a href="#projects" class="btn btn-primary">View My Work</a>
-                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+
+                <a href="#projects" class="btn btn-primary">
+                  <strong>View My Work</strong>
+                </a>
+
+                <a href="#contact" class="btn btn-secondary">
+                    <strong>Contact Me</strong>
+                </a>
+
             </div>
+
         </section>
- 
-        <!-- ABOUT SECTION -->
+
+        <!-- About -->
+
         <section id="about" class="about-section">
+
             <h2>About Me</h2>
+
             <div class="about-content">
+
                 <figure class="profile-figure">
-                    <img src="profile.jpg" alt="Aadya Sinha profile photo" width="300">
-                    <figcaption>Aadya Sinha — Web Developer</figcaption>
+
+                    <img
+                        src="profile.jpg"
+                        alt="Portrait of Aadya Sinha for the portfolio profile picture"
+                        width="300px" height="300px"> 
+
+                    <figcaption>
+                        Aadya Sinha — Web Developer
+                    </figcaption>
+
                 </figure>
+
                 <div class="about-text">
-                    <p>I'm a passionate web developer...</p>
+
+                    <p>
+                        I'm a <strong>passionate web developer</strong>
+                        who enjoys creating responsive, accessible,
+                        and user-friendly websites using modern
+                        web technologies.
+                    </p>
+
                 </div>
+
             </div>
+
         </section>
- 
-        <!-- SKILLS SECTION -->
-        <section id="skills" class="skills-section">
-            <h2>Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-item" data-level="90">HTML5</div>
-                <div class="skill-item" data-level="80">CSS3</div>
-                <div class="skill-item" data-level="75">JavaScript</div>
-                <div class="skill-item" data-level="65">React</div>
-            </div>
-        </section>
- 
-        <!-- PROJECTS SECTION -->
+        <!-- Skills -->
+       <!-- Skills -->
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills-grid">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">React</div>
+    </div>
+</section>
+
+        <!-- Projects -->
+
         <section id="projects" class="projects-section">
+
             <h2>My Projects</h2>
+
             <div class="projects-grid">
-                <article class="project-card" data-category="web">
-                    <img src="project1.jpg" alt="Weather App screenshot">
+
+                <!-- Project 1 -->
+
+                <article
+                    class="project-card"
+                    data-category="web"
+                    data-year="2026">
+
+                    <img
+                        src="project1.jpg"
+                        alt="Screenshot of Weather App">
+                        <div>project-card body</div>
+
                     <h3>Weather App</h3>
-                    <p>Real-time weather dashboard using OpenWeather API</p>
+
+                    <p>
+                        Real-time weather dashboard using
+                        OpenWeather API.
+                    </p>
+
                     <div class="project-tags">
+
                         <span class="tag">React</span>
+
                         <span class="tag">API</span>
+
                     </div>
-                    <a href="#" class="btn">Live Demo</a>
-                    <a href="#" class="btn">GitHub</a>
+
+                    <a href="#" class="btn">
+                        Live Demo
+                    </a>
+
+                    <a href="#" class="btn">
+                        GitHub
+                    </a>
+
                 </article>
-            </div>
-        </section>
- 
-        <!-- CONTACT SECTION -->
-        <section id="contact" class="contact-section">
-            <h2>Get In Touch</h2>
-            <form id="contact-form" action="#" method="POST" novalidate>
-                <div class="form-group">
-                    <label for="name">Name</label>
-                    <input type="text" id="name" name="name" required>
-                </div>
-                <div class="form-group">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
-                <div class="form-group">
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="5" required></textarea>
-                </div>
-                <button type="submit" class="btn btn-primary">Send Message</button>
-            </form>
-        </section>
- 
-    </main>
- 
-    <!-- FOOTER -->
-  <footer class="site-footer">
+
+                <!-- Project 2 -->
+
+ <article
+                 class="project-card"
+                 data-category="website"
+                 data-year="2026">
+            <img
+            src="project2.jpg"
+            alt="Screenshot of Restaurant Menu website">
+
+    <h3>Restaurant Menu</h3>
+
     <p>
-        &copy; <span class="footer-year"></span> Aadya Sinha        .
-        Built with HTML, CSS & ❤️
+        A responsive restaurant menu website featuring
+        food categories, prices, and an attractive layout
+        for customers.
     </p>
- 
-    <nav aria-label="Social links">
-        <a href="https://github.com/aadyasinha2208-rgb" target="_blank">github.com/aadyasinha2208-rgb</a></p>
-        <a href="https://www.linkedin.com/in/aadya-sinha-03a108373" target="_blank">linkedin.com/in/aadyasinha</a></p>
-    </nav>
- </footer>
- 
-    <!-- JavaScript will go here from Day 8! -->
+
+    <div class="project-tags">
+
+        <span class="tag">HTML</span>
+
+        
+
+       
+    </div>
+
+    <a href="#" class="btn">
+        Live Demo
+    </a>
+
+    <a href="#" class="btn">
+        GitHub
+    </a>
+
+</article>
+
+     </div>
+
+        </section>
+
+        <!-- Video -->
+
+        <section class="video-section">
+
+            <h2>Project Demo</h2>
+
+            <video width="600" controls>
+
+                <source src="demo.mp4" type="video/mp4">
+
+                Your browser does not support the video tag.
+
+            </video>
+
+        </section>
+
+        <!-- Contact -->
+
+        <section id="contact" class="contact-section">
+
+            <h2>Get In Touch</h2>
+
+            <form
+                id="contact-form"
+                action="#"
+                method="POST"
+                novalidate>
+
+                <div class="form-group">
+
+                    <label for="name">
+                        Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="message">
+                        Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        required></textarea>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="btn btn-primary">
+
+                    Send Message🚀
+
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer">
+
+        <p>
+            &copy; 2026 Aadya Sinha.
+            Built with HTML,CSS & ❤️
+        </p>
+
+        <nav aria-label="Social Links">
+
+            <a
+                href="https://github.com/aadyasinha2208-rgb"
+                target="_blank">
+
+                GitHub
+
+            </a>
+
+            |
+
+            <a
+                href="https://www.linkedin.com/in/aadya-sinha-03a108373"
+                target="_blank">
+
+                LinkedIn
+
+            </a>
+
+        </nav>
+
+    </footer>
+
+    <!-- JavaScript -->
+
     <script src="script.js"></script>
+
 </body>
 </html>
- 
