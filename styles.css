@@ -70,9 +70,14 @@ body {           /* Base styling for the body element */
     display: inline-block;
     background-color: var(--primary);
     padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
     text-decoration:none;
     color: var(--white);
-    transition: background-color 0.3s, color 0.3s;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-color: var(--primary);
 }
 
 .btn:hover {    /* Hover effect for buttons */
@@ -112,7 +117,6 @@ body {           /* Base styling for the body element */
 /* PROJECTS SECTION */
 #projects { /* ID selector for the projects section */
     padding: 40px 1%;
-    background-color: var(--light);
 }
 .projects-grid { /* Class selector for the grid of projects */
     display: grid;
@@ -147,7 +151,161 @@ body {           /* Base styling for the body element */
     display: flex;
     flex-direction: column; 
 }
+/*ABOUT SECTION */
+.about-content { /* Class selector for the about section content */
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 1000px;
+    margin: 0 auto;
+
+}
+/* Profile Picture */
+.profile-figure { /* Class selector for the profile figure */
+    text-align: center;
+    margin: 20px 0;
+}
+
+.profile-figure img { /* Styling for the profile image */
+    width: 300px;
+    height: 300px;
+    border: 5px solid var(--primary);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+   
+}
+
+.profile-figure figcaption { /* Styling for the caption of the profile figure */
+    margin-top: 10px;
+    font-weight: bold;
+}
+.profile-figure :hover { /* Hover effect for the profile figure */
+    transform: scale(1.05); /* Slightly enlarge the image */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Add a subtle shadow */
+}
+/*SECTION STYLES */
+section { /* Styling for all section elements */
+    padding: 40px 5%;
+}
+section h2 { /* Styling for all h2 headings inside sections */
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: var(--primary);
+}
+section h2::after { /* Styling for the pseudo-element after h2 headings */
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: var(--accent);
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/*==ANIMATIONS ==*/
+@keyframes fadeInUp {/* Keyframes for fade-in animation */
+from {opacity: 0; transform: translateY(20px);}
+to {opacity: 1; transform: translateY(0);}
+}
+.hero-section h1{
+    animation: fadeInUp 1.5s ease forwards;
+}
+.hero-buttons a{
+    animation: fadeInUp 1.5s ease forwards;
+}
+.hero-section p{
+    animation: fadeInUp 1.5s ease forwards;
+}
+/* === CONTACT FORM === */
+.contact-section{
+    background: var(--light);
+}
+ 
+.form-group{
+    margin-bottom: 24px;
+}
+ 
+.form-group label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--primary);
+}
+ 
+.form-group input,
+.form-group textarea,
+.form-select{
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid #DDD;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group .form-select:focus{
+    border-color: var(--primary);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(27, 79, 114, 0.2);
+}
+ 
+/* === FOOTER === */
+.site-footer{
+    background: var(--primary);
+    color: rgba(255, 255, 255, 0.8);
+    text-align: center;
+    padding: 40px 5%;
+
+}
 
 
+ 
+/* === RESPONSIVE === */
+@media (max-width: 768px){
+    .nav-links{ display: none;}
+    .menu-toggle {display: block;}
+    .hero-section h1 {font-size: 2rem;}
+    .projects-grid {grid-template-columns: 1fr;}
+}
+ 
+/* CSS ADDED FOR MENU TOGGLE */
+/* === MOBILE NAVIGATION ==== */
+.menu-toggle{
+    display: none;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 30px;
+    cursor: pointer;
+ 
+}
+@media (max-width:768px){
+    .menu-toggle{
+        display:block;
+    }
+    .nav-links{
+        display:none;
+        position:absolute;
+        top:70px;
+        left:0;
+        width:100%;
+        background:#1B4F72;
+        flex-direction:column;
+        text-align:center;
+        padding:20px 0;
+        gap:20px;
+    }
+.nav-links.open{
+        display:flex;
+ 
+    }
+}
    
  
